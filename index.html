@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06163d">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>送你一棵奶龙圣诞树 🎄</title>
+<meta name="description" content="六只奶龙藏了六封信。点一点，拆开你的圣诞祝福。">
+<meta property="og:title" content="送你一棵奶龙圣诞树 🎄">
+<meta property="og:description" content="每只奶龙都藏着一封信，还有一场雪等着你。">
+<meta property="og:image" content="https://wlodarekchryst-beep.github.io/snowletter-25/cover.jpg">
+<link rel="icon" href="star.svg">
+<link rel="preload" href="tree.webp" as="image">
+<link rel="preload" href="holiday.woff" as="font" crossorigin>
+<link rel="stylesheet" href="card.css">
+</head>
+<body>
+<svg aria-hidden="true" style="width:0;height:0;position:absolute;overflow:hidden" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m3.2 6.6 7.4 5.5a2.3 2.3 0 0 0 2.8 0l7.4-5.5m-17 10.9 5.7-5.6m10.7 5.6-5.7-5.6"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M8.7 17.2V5.7l11-2.4v11.4M8.7 9.7l11-2.4"/><ellipse cx="5.7" cy="17.8" rx="3" ry="2.5" fill="currentColor"/><ellipse cx="16.7" cy="15.3" rx="3" ry="2.5" fill="currentColor"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 3c1 6.8 2.5 8 8.5 9.5C12 14 11 15.8 10 22c-1.3-6-2.5-8.1-8.5-9.5C7 11 8.7 9.6 10 3Z"/><path d="M18.5 1v6.5M15.3 4.2h6.4M20 16.5v4M18 18.5h4"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="m4.3 15.6 11.9-12a2.5 2.5 0 0 1 3.7.1l.6.6a2.5 2.5 0 0 1 0 3.5L8.6 19.7 3 21l1.3-5.4Zm9.8-9.8 4.1 4.1M4.5 15.5l4.1 4.1m4.6 1.2h8"/></symbol>
+<symbol id="tap" viewBox="0 0 24 24"><path d="M6.5 10.5V6a2 2 0 0 1 4 0v6-2a1.9 1.9 0 0 1 3.7 0v2-1a1.8 1.8 0 0 1 3.5.4v1.2a1.6 1.6 0 0 1 3.2 0v2.9c0 4.1-2.5 6.5-6.5 6.5h-2.8c-2.4 0-4-1-5.3-2.8l-3.8-5a1.9 1.9 0 0 1 2.9-2.5l1.1 1.1v-2.3ZM2 6h1.1M3.4 1.9l1.1 1.2m8 0 1.2-1.3M14 6h1.2"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v8a2 2 0 0 0 2 2"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M4 11a8 8 0 0 1 14-4l2 2m0-5v5h-5M20 13a8 8 0 0 1-14 4l-2-2m0 5v-5h5"/></symbol>
+</defs></svg>
+<div id="sky" aria-hidden="true"></div>
+<main id="home">
+ <header id="heading">
+  <button id="letter" class="round" aria-label="拆开圣诞来信"><svg><use href="#mail"/></svg><i></i></button>
+  <div class="masthead">
+   <div class="english" lang="en">Merry Christmas</div>
+   <h1 aria-label="奶龙圣诞树"><span>奶</span><span>龙</span><span>圣</span><span>诞</span><span>树</span></h1>
+  </div>
+  <button id="music" class="round sound" aria-pressed="false" aria-label="播放圣诞音乐"><svg><use href="#sound"/></svg></button>
+ </header>
+ <div id="scene">
+  <img id="art" alt="雪夜里，六只奶龙在挂满彩灯的圣诞树上，有的捧腹大笑，有的抱着礼物。" src="tree.webp" width="1024" height="1536" draggable="false" fetchpriority="high">
+  <nav id="spots" aria-label="点奶龙、树顶星星或树下礼盒"></nav>
+ </div>
+ <footer>
+  <button id="guide" class="hint"><svg><use href="#tap"/></svg><span>点一点奶龙，拆开它藏的祝福</span></button>
+  <div class="actions">
+   <button id="winter" class="action inky"><svg><use href="#spark"/></svg>看星光树</button>
+   <button id="write" class="action red"><svg><use href="#pen"/></svg>写给朋友</button>
+  </div>
+ </footer>
+</main>
+<div id="shade" hidden>
+ <section id="sheet" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <button id="close" class="close" aria-label="关闭"><svg><use href="#cross"/></svg></button>
+  <article id="reading" hidden>
+   <div class="stamp" aria-hidden="true"><div id="portrait"></div></div>
+   <div id="postmark" class="english" lang="en">A little wish for you</div>
+   <h2 id="wishTitle"></h2>
+   <p id="wishBody"></p><p id="wishBy"></p>
+   <div class="seam"><span>♥</span></div>
+   <div class="actions">
+    <button class="action pale" id="again">再拆一封</button>
+    <button class="action red" id="sendWish"><svg><use href="#mail"/></svg>把它送人</button>
+   </div>
+  </article>
+  <form id="editor" hidden>
+   <div class="english" lang="en">From me to you</div><h2 id="sendTitle">写一张圣诞卡</h2>
+   <div class="names">
+    <label>送给<input id="recipient" maxlength="12" placeholder="朋友的昵称" autocomplete="off"></label>
+    <label>署名<input id="author" maxlength="12" placeholder="你的昵称" autocomplete="off"></label>
+   </div>
+   <div class="msg-row"><label for="message">想说的话</label><button type="button" id="another"><svg><use href="#repeat"/></svg>换一句</button></div>
+   <textarea id="message" rows="4" maxlength="48" placeholder="写一句你们才懂的话吧"></textarea>
+   <div class="fieldsmeta"><span>昵称和署名可以留空</span><output id="count">0 / 48</output></div>
+   <button class="action red full" type="submit" id="createCard"><svg><use href="#mail"/></svg>生成分享卡</button>
+   <p class="privacy">拿到专属链接或二维码的人都能读到这封信。</p>
+  </form>
+  <article id="sharing" hidden>
+   <h2 id="readyTitle">圣诞卡写好啦</h2>
+   <img id="poster" alt="可保存并发送给微信好友的贺卡和专属二维码">
+   <p id="saveHint">长按图片保存，或复制链接发给微信好友</p>
+   <div class="actions"><button class="action pale" id="editBack">修改</button><button class="action red" id="copyLink"><svg><use href="#copy"/></svg>复制链接</button></div>
+   <input id="manualLink" hidden readonly aria-label="专属链接">
+   <a id="download" download="圣诞贺卡.png">保存图片</a>
+  </article>
+ </section>
+</div>
+<div id="notice" hidden role="status" aria-live="polite"></div>
+<audio id="box" preload="none" loop src="bells.mp3"></audio>
+<script src="qr.js"></script>
+<script src="card.js"></script>
+</body></html>
